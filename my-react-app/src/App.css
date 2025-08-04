@@ -1,0 +1,93 @@
+* {
+  margin: 0%;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.headerSection {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(150, 86, 134);
+  color: white;
+  padding-top: 20px;
+}
+
+.center ul li {
+  list-style: none;
+  display: inline-flex;
+  margin: 0px 10px;
+
+}
+@keyframes popUp {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+.title{
+ font-family: 'Playfair Display', serif;  /* Elegant, premium look */
+  /* font-size: 48px; */
+  color: #ff007f; /* Pinkish fashion tone */
+  text-align: left;
+  /* letter-spacing: 2px; */
+  text-transform: uppercase;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+  /* margin-bottom: 20px; */
+  animation: popUp 0.8s ease;
+}
+
+.left {
+  flex: 2;
+  /* border: 1px solid black; */
+}
+
+.center {
+  flex: 4;
+  /* border: 1px solid black; */
+}
+
+.search {
+  flex: 2;
+  /* border: 1px solid black; */
+}
+
+.search input{
+  padding: 5px;
+  width: 20rem;
+  border-radius: 5px;
+  margin-left: -150px;
+
+}
+
+.right {
+  flex: 2;
+  /* border: 1px solid black; */
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 10px;
+}
+
+
+.bannerBox{
+  margin: 10px 0px;
+}
+
+.bannerBox img{
+  width:100%;
+}
+
+.menImages{
+  display: flex;
+  gap: 10px;
+}
+.menImages img{
+  width: 220px;
+  height: 220px;
+}
